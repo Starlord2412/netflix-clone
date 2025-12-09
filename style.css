@@ -1,0 +1,99 @@
+*{
+    margin: 0px;
+}
+
+.logo{
+    background-image: url("logo.jpeg");
+    background-size: cover;
+    height:120px;
+    width: 400px;
+}
+
+.navbar{
+    height: 120px;
+    background-color: black;
+    display: flex;
+}
+header{
+   height: 1000px;
+   background-image:url("R.jpeg") ;
+   background-size: cover;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   
+}
+main{
+    height: 500px;
+    background-color: black;
+}
+.lang{
+    height: 50px;
+    width: 100px;
+    color: white;
+    background-color: black;
+    border: 1.5px solid white;
+    border-radius: 5px;
+}
+.sign-in{
+    height: 50px;
+    width: 100px;
+    color: white;
+    background-color: black;
+    border: 1.5px solid white;
+    border-radius: 5px;
+}
+
+p{
+    color: white;
+}
+.x{
+    font-weight: 700;
+    font-size: 70px;
+    font-family: sans-serif;
+}
+.y{
+ font-size:35px ;
+ font-family: sans-serif;
+
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    line-height: 65px;
+    justify-content: center;
+    height: 500px;
+    width: 900px;
+    
+}
+input{
+    width: 400px;
+    height: 90px;
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+    font-size: 30px;
+    border: 1px solid black;
+}
+.get-butt{
+    height: 90px;
+    width: 250px;
+    border-radius: 5px;
+    background-color: red;
+    color: white;
+    font-size: 30px;
+    margin-left: 20px;
+    border: none;
+}
+.getstart{
+    margin-top: 20px;
+    display: flex;
+  
+}
+.border:active{
+    border: 2px solid white;
+ 
+}
+.get-butt:active{
+    background-color: brown;
+}
